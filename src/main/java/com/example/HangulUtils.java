@@ -1,5 +1,7 @@
 package com.example;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
 
 public class HangulUtils {
@@ -47,4 +49,40 @@ public class HangulUtils {
             Map.entry('ㅞ', "np"), Map.entry('ㅟ', "nl"), Map.entry('ㅠ', "b"),
             Map.entry('ㅡ', "m"), Map.entry('ㅢ', "ml"), Map.entry('ㅣ', "l")
     );
+
+    // 1打分の情報（画面に表示する文字と、押すべき英語キーのペア）
+    public record KeyStroke(String displayJamo, String keyChar) {}
+    
+    public static List<KeyStroke> decompose(String word) {
+        List<KeyStroke> list = new ArrayList<>();
+
+        for (char c : word.toCharArray()) {
+            if(c >= 0xAC00 && c <= 0xD7A3) {
+                int base = c - 0xAC00;
+                int cho = base / (21 * 28);
+                int jung = (base % (21 * 28)) / 28;
+                int jong = base % 28;
+
+                addStrokes(list, CHOSUNG[cho]);
+                addStrokes(list, JUNGSUNG[jung]);
+                if(jong > 0) {
+                    addStrokes(list, JONGSUNG[jong]);
+                }
+                
+            }
+        }
+        return list;
+    }
+
+    private static void addStrokes(List<KeyStroke> list, char jamo) {
+        String keys = JAMO_TO_KEY.get(jamo);
+        if(keys != null) {
+            if(keys.length() == 1) {
+                list.add(new KeyStroke(String.valueOf(jamo), keys));
+            } else if (keys.length() == 2) {
+                list.add(new KeyStroke(String.valueOf(jamo), keys.substring(0, 1)));
+                list.add(new KeyStroke("", keys.substring(1, 2)));
+            }
+        }
+    }
 }
