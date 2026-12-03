@@ -1,7 +1,11 @@
 package com.example;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
+import javafx.scene.control.Label;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 
@@ -21,6 +25,16 @@ public class MainController {
     private Button goResultButton;//仮のボタン
     @FXML 
     private Button backToTitleButton;
+
+    @FXML 
+    private Label wordLabel;
+    @FXML 
+    private Label strokeLabel;
+    @FXML 
+    private Label missLabel;
+
+    private List<HangulUtils.KeyStroke> strokes = new ArrayList<>();
+    private int currentStrokeIndex = 0;
 
     @FXML
     private void initialize() {
