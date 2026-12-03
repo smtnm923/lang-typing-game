@@ -3,9 +3,11 @@ package com.example;
 import java.util.ArrayList;
 import java.util.List;
 
+import javafx.application.Platform;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
+import javafx.scene.input.KeyEvent;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 
@@ -49,11 +51,15 @@ public class MainController {
         backToTitleButton.setOnAction(e -> {
             showTitlePane();
         });
+
+        Platform.runLater(() -> {
+            rootPane.getScene().setOnKeyPressed(e -> handleKeyPressed(e));
+        });
     }
 
     private void startGame(){
         showGamePane();
-        loadWord("한국");
+        loadWord("감사합니다");
         rootPane.requestFocus();
     }
 
@@ -71,6 +77,31 @@ public class MainController {
             sb.append(strokes.get(i).displayJamo());
         }
         strokeLabel.setText(sb.toString()); 
+    }
+
+    private void handleKeyPressed(KeyEvent event){
+        if(!gamePane.isVisible()){
+            return;
+        }
+
+        String typed = event.getText();
+        if(typed == null || typed.isEmpty()){
+            return;
+        }
+
+        HangulUtils.KeyStroke expected = strokes.get(currentStrokeIndex);
+        if(expected.keyChar().equals(typed)){
+            missLabel.setText("");
+            currentStrokeIndex++;
+
+            if(currentStrokeIndex >= strokes.size()){
+                showResultPane();
+            } else{
+                updateStrokeLabel();
+            }
+        } else {
+            missLabel.setText("ミス！[ " + expected.displayJamo() + " ] を入力してください");
+        }
     }
 
 
