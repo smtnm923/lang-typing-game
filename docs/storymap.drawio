@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="CGc5rWX-RgqujlAM1KPO" name="ページ-1">
-        <mxGraphModel dx="1631" dy="443" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="1605" dy="517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -37,7 +37,7 @@
                 <mxCell id="hnrJwDcMSmcJuXUdxc3X-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="選択肢から選んでからスタートする" vertex="1">
                     <mxGeometry height="60" width="120" x="80" y="340" as="geometry"/>
                 </mxCell>
-                <mxCell id="hnrJwDcMSmcJuXUdxc3X-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="画面に出てきた文字をそのまま入力する" vertex="1">
+                <mxCell id="hnrJwDcMSmcJuXUdxc3X-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅画面に出てきた文字をそのまま入力する" vertex="1">
                     <mxGeometry height="60" width="120" x="880" y="260" as="geometry"/>
                 </mxCell>
                 <mxCell id="hnrJwDcMSmcJuXUdxc3X-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="韓国語のみ選択できる" vertex="1">
@@ -112,7 +112,7 @@
                 <mxCell id="hnrJwDcMSmcJuXUdxc3X-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="リプレイボタン追加する" vertex="1">
                     <mxGeometry height="60" width="120" x="1360" y="340" as="geometry"/>
                 </mxCell>
-                <mxCell id="hnrJwDcMSmcJuXUdxc3X-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ミスをしたら警告がなる" vertex="1">
+                <mxCell id="hnrJwDcMSmcJuXUdxc3X-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅ミスをしたら警告がなる" vertex="1">
                     <mxGeometry height="60" width="120" x="1040" y="260" as="geometry"/>
                 </mxCell>
                 <mxCell id="hnrJwDcMSmcJuXUdxc3X-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="固定の10問を順番に出題" vertex="1">
@@ -121,7 +121,7 @@
                 <mxCell id="hnrJwDcMSmcJuXUdxc3X-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="単語リストからランダムで指定問数を出題する" vertex="1">
                     <mxGeometry height="60" width="120" x="560" y="340" as="geometry"/>
                 </mxCell>
-                <mxCell id="hnrJwDcMSmcJuXUdxc3X-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="問題の単語と自分の入力欄を表示する" vertex="1">
+                <mxCell id="hnrJwDcMSmcJuXUdxc3X-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="✅問題の単語と自分の入力欄を表示する" vertex="1">
                     <mxGeometry height="60" width="120" x="720" y="260" as="geometry"/>
                 </mxCell>
                 <mxCell id="hnrJwDcMSmcJuXUdxc3X-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="選択画面に戻る・&lt;br&gt;もう一回遊ぶ" vertex="1">
