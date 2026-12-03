@@ -30,7 +30,7 @@
                </children></VBox>
             <VBox fx:id="gamePane" alignment="CENTER" prefHeight="200.0" prefWidth="100.0" spacing="20.0" visible="false">
                <children>
-                  <Label fx:id="wordLabel" text="한국">
+                  <Label fx:id="wordLabel">
                      <font>
                         <Font size="50.0" />
                      </font>
@@ -38,7 +38,7 @@
                         <Insets />
                      </VBox.margin>
                   </Label>
-                  <Label fx:id="strokeLabel" alignment="TOP_CENTER" prefHeight="36.0" prefWidth="286.0" text="ㅎㅏㄴㄱㅜㄱ" textAlignment="CENTER">
+                  <Label fx:id="strokeLabel" alignment="TOP_CENTER" prefHeight="36.0" prefWidth="286.0" textAlignment="CENTER">
                      <font>
                         <Font size="32.0" />
                      </font>
