@@ -38,8 +38,10 @@ public class MainController {
 
     @FXML
     private void initialize() {
+        showTitlePane();
+
         startButton.setOnAction(e -> {
-            showGamePane();
+            startGame();
         });
         goResultButton.setOnAction(e -> {
             showResultPane();
@@ -48,6 +50,29 @@ public class MainController {
             showTitlePane();
         });
     }
+
+    private void startGame(){
+        showGamePane();
+        loadWord("한국");
+        rootPane.requestFocus();
+    }
+
+    private void loadWord(String word){
+        wordLabel.setText(word);
+        missLabel.setText("");
+        strokes = HangulUtils.decompose(word);
+        currentStrokeIndex = 0;
+        updateStrokeLabel();
+    }
+
+    private void updateStrokeLabel(){
+        StringBuilder sb = new StringBuilder();
+        for(int i = currentStrokeIndex; i < strokes.size(); i++){
+            sb.append(strokes.get(i).displayJamo());
+        }
+        strokeLabel.setText(sb.toString()); 
+    }
+
 
     private void showTitlePane() {
         titlePane.setVisible(true);
